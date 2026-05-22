@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/blockchain_Project/static/css/main.e11677eb.chunk.css",
+    "main.js": "/blockchain_Project/static/js/main.d1caf818.chunk.js",
+    "main.js.map": "/blockchain_Project/static/js/main.d1caf818.chunk.js.map",
+    "runtime-main.js": "/blockchain_Project/static/js/runtime-main.231893b1.js",
+    "runtime-main.js.map": "/blockchain_Project/static/js/runtime-main.231893b1.js.map",
+    "static/js/2.c5607fdd.chunk.js": "/blockchain_Project/static/js/2.c5607fdd.chunk.js",
+    "static/js/2.c5607fdd.chunk.js.map": "/blockchain_Project/static/js/2.c5607fdd.chunk.js.map",
+    "static/js/3.96a59e86.chunk.js": "/blockchain_Project/static/js/3.96a59e86.chunk.js",
+    "static/js/3.96a59e86.chunk.js.map": "/blockchain_Project/static/js/3.96a59e86.chunk.js.map",
+    "index.html": "/blockchain_Project/index.html",
+    "precache-manifest.93fc28100c0bd6061b1490cce1f0d57b.js": "/blockchain_Project/precache-manifest.93fc28100c0bd6061b1490cce1f0d57b.js",
+    "service-worker.js": "/blockchain_Project/service-worker.js",
+    "static/css/main.e11677eb.chunk.css.map": "/blockchain_Project/static/css/main.e11677eb.chunk.css.map"
+  }
+}
